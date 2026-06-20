@@ -64,8 +64,9 @@
                 <!-- Logo & Title -->
                 <div class="flex items-center space-x-3">
                     <div class="bg-amber-500 p-2 rounded-xl text-emerald-950">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+                        <!-- Icono de inicio / granja en el logo -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
                         </svg>
                     </div>
                     <div>
@@ -92,7 +93,7 @@
 
                 <!-- Mobile Header Title -->
                 <div class="md:hidden">
-                    <span class="text-xs bg-emerald-900 px-3 py-1.5 rounded-full text-amber-300 font-medium font-bold">Nueva Concepción</span>
+                    <span class="text-xs bg-emerald-900 px-3 py-1.5 rounded-full text-amber-300 font-bold">Nueva Concepción</span>
                 </div>
             </div>
         </div>
@@ -101,7 +102,10 @@
     <!-- Mobile Navigation Bottom Bar (no-print) -->
     <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-stone-200 shadow-lg z-50 grid grid-cols-4 text-center no-print">
         <button onclick="switchTab('dashboard')" class="mobile-tab-btn flex flex-col items-center justify-center py-2 text-emerald-800 font-medium active-mobile-tab">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2v-4zM14 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2v-4z"></path></svg>
+            <!-- Icono de inicio / granja artesanal -->
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+            </svg>
             <span class="text-[10px] mt-1">Inicio</span>
         </button>
         <button onclick="switchTab('gallinas')" class="mobile-tab-btn flex flex-col items-center justify-center py-2 text-stone-500 font-medium">
@@ -270,15 +274,10 @@
 
                 <div id="gallinas-accordion-container" class="divide-y divide-stone-150">
                     <!-- Se llena dinámicamente vía JS -->
-                    <div class="text-center py-12 text-stone-400 text-xs space-y-3">
-                        <svg class="w-12 h-12 text-stone-300 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
-                        <p class="font-bold text-stone-500">Sin gallinas en el censo.</p>
-                        <p class="text-stone-400 max-w-md mx-auto">Para comenzar, utiliza la caja superior para cargar un archivo JSON o pegar tus datos en cualquier estructura.</p>
-                    </div>
                 </div>
             </div>
 
-            <!-- Acciones de Gestión Críticas (Danger Zone reubicada aquí en la pestaña de Gallinas) -->
+            <!-- Acciones de Gestión Críticas -->
             <div class="p-6 bg-red-50 border border-red-150 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-print mt-6">
                 <div>
                     <h4 class="font-bold text-red-950 text-sm">Zona de Seguridad del Censo</h4>
@@ -318,7 +317,7 @@
                         <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between border-b border-stone-100 pb-3 gap-2">
                             <div>
                                 <h3 class="font-bold text-stone-900 text-base">Fórmulas Guía e Instrucciones de Mezclado</h3>
-                                <p class="text-xs text-stone-500">Ajusta la etapa para ver la composición y las instrucciones para producir 100 libras.</p>
+                                <p class="text-xs text-stone-500">Ajusta la etapa para ver la composición, modificar ingredientes alternativos y producir 100 libras.</p>
                             </div>
                             <select id="receta-etapa-selector" onchange="actualizarDetalleReceta()" class="bg-stone-100 border border-stone-200 rounded-lg p-2 text-xs font-bold focus:outline-none text-emerald-800">
                                 <option value="1">Etapa 1: Iniciación (Semanas 1-4)</option>
@@ -456,8 +455,8 @@
     <script>
         // --- BASE DE DATOS DE LA APLICACIÓN ---
 
-        // Fórmulas de Alimento (Valores ajustados a libras. 1 gramo = 0.00220462 libras)
-        const etapasAlimentacion = {
+        // Fórmulas de Alimento Predeterminadas
+        const etapasAlimentacionDefecto = {
             1: {
                 titulo: "Iniciación",
                 semanas: "Semanas 1 a 4",
@@ -480,11 +479,11 @@
                 proteina: "18%",
                 descripcion: "Etapa de desarrollo esquelético y plumaje definitivo. Se introduce el forraje local.",
                 ingredientes: [
-                    { nombre: "Maicillo (Sorgo molido local)", porcentaje: 50, category: "energia" },
-                    { nombre: "Frijol de descarte tostado", porcentaje: 20, category: "proteina" },
-                    { nombre: "Salvado de trigo o pulitura", porcentaje: 15, category: "fibra" },
-                    { nombre: "Hojas de Chipilín deshidratadas", porcentaje: 10, category: "vitamina" },
-                    { nombre: "Cáscara de huevo triturada", porcentaje: 5, category: "calcio" }
+                    { nombre: "Maicillo (Sorgo molido local)", porcentaje: 50, categoria: "energia" },
+                    { nombre: "Frijol de descarte tostado", porcentaje: 20, categoria: "proteina" },
+                    { nombre: "Salvado de trigo o pulitura", porcentaje: 15, categoria: "fibra" },
+                    { nombre: "Hojas de Chipilín deshidratadas", porcentaje: 10, categoria: "vitamina" },
+                    { nombre: "Cáscara de huevo triturada", porcentaje: 5, categoria: "calcio" }
                 ],
                 consejo: "Añade cascajo fino de río Lempa en un plato aparte para mejorar la digestión mecánica en la molleja."
             },
@@ -495,11 +494,11 @@
                 proteina: "15% - 16%",
                 descripcion: "Preparación de la estructura física del ave. Hay que evitar exceso de grasa para no comprometer la postura posterior.",
                 ingredientes: [
-                    { nombre: "Maicillo o Maíz quebrado grueso", porcentaje: 45, category: "energia" },
-                    { nombre: "Salvado de trigo", porcentaje: 25, category: "fibra" },
-                    { nombre: "Semilla de Morro tostada y triturada", porcentaje: 15, category: "proteina" },
-                    { nombre: "Hojas de Madero Negro (Madero)", porcentaje: 10, category: "vitamina" },
-                    { nombre: "Cáscara de huevo triturada o Caliza", porcentaje: 5, category: "calcio" }
+                    { nombre: "Maicillo o Maíz quebrado grueso", porcentaje: 45, categoria: "energia" },
+                    { nombre: "Salvado de trigo", porcentaje: 25, categoria: "fibra" },
+                    { nombre: "Semilla de Morro tostada y triturada", porcentaje: 15, categoria: "proteina" },
+                    { nombre: "Hojas de Madero Negro (Madero)", porcentaje: 10, categoria: "vitamina" },
+                    { nombre: "Cáscara de huevo triturada o Caliza", porcentaje: 5, categoria: "calcio" }
                 ],
                 consejo: "Promueve el pastoreo para que las aves ganen fuerza."
             },
@@ -510,15 +509,63 @@
                 proteina: "16% - 17%",
                 descripcion: "Fase de transición. Demanda alta de calcio concentrado para la formación de cáscaras gruesas de huevos.",
                 ingredientes: [
-                    { nombre: "Maicillo o granos enteros de trigo", porcentaje: 40, category: "energia" },
-                    { nombre: "Salvado de trigo o subproductos", porcentaje: 20, category: "fibra" },
-                    { nombre: "Frijol común tostado", porcentaje: 15, category: "proteina" },
-                    { nombre: "Cáscara de huevo o Conchilla molida", porcentaje: 10, category: "calcio" },
-                    { nombre: "Forraje verde o malezas deshidratadas", porcentaje: 10, category: "vitamina" },
-                    { nombre: "Ceniza de leña apagada y cernida", porcentaje: 5, category: "calcio" }
+                    { nombre: "Maicillo o granos enteros de trigo", porcentaje: 40, categoria: "energia" },
+                    { nombre: "Salvado de trigo o subproductos", porcentaje: 20, categoria: "fibra" },
+                    { nombre: "Frijol común tostado", porcentaje: 15, categoria: "proteina" },
+                    { nombre: "Cáscara de huevo o Conchilla molida", porcentaje: 10, categoria: "calcio" },
+                    { nombre: "Forraje verde o malezas deshidratadas", porcentaje: 10, categoria: "vitamina" },
+                    { nombre: "Ceniza de leña apagada y cernida", porcentaje: 5, categoria: "calcio" }
                 ],
                 consejo: "Instala nidales con paja limpia para que se familiaricen."
             }
+        };
+
+        // --- CATÁLOGO DE REEMPLAZOS NUTRICIONALES (Mínimo 5 alternativas por categoría) ---
+        const catalogoReemplazos = {
+            energia: [
+                { nombre: "Maíz amarillo molido extra fino", precioSugerido: 0.28 },
+                { nombre: "Maicillo (Sorgo molido local)", precioSugerido: 0.18 },
+                { nombre: "Maicillo o Maíz quebrado grueso", precioSugerido: 0.20 },
+                { nombre: "Maicillo o granos enteros de trigo", precioSugerido: 0.22 },
+                { nombre: "Arroz de descarte molido artesanal", precioSugerido: 0.19 },
+                { nombre: "Yuca picada seca al sol", precioSugerido: 0.16 },
+                { nombre: "Cebada molida local", precioSugerido: 0.24 }
+            ],
+            proteina: [
+                { nombre: "Soya tostada", precioSugerido: 0.42 },
+                { nombre: "Frijol de descarte tostado", precioSugerido: 0.25 },
+                { nombre: "Harina de legumbres", precioSugerido: 0.35 },
+                { nombre: "Semilla de Morro tostada y triturada", precioSugerido: 0.45 },
+                { nombre: "Frijol común tostado", precioSugerido: 0.32 },
+                { nombre: "Harina de lombriz de tierra deshidratada", precioSugerido: 0.70 },
+                { nombre: "Harina de pescado artesanal de río", precioSugerido: 0.55 }
+            ],
+            fibra: [
+                { nombre: "Salvado de trigo o pulitura", precioSugerido: 0.22 },
+                { nombre: "Salvado de trigo", precioSugerido: 0.18 },
+                { nombre: "Salvado de trigo o subproductos", precioSugerido: 0.17 },
+                { nombre: "Salvado de maíz artesanal", precioSugerido: 0.14 },
+                { nombre: "Pulpa de café seca molida", precioSugerido: 0.10 },
+                { nombre: "Tusa de maíz seca molida fina", precioSugerido: 0.08 }
+            ],
+            vitamina: [
+                { nombre: "Marango deshidratado molido (Moringa)", precioSugerido: 0.60 },
+                { nombre: "Hojas de Chipilín deshidratadas", precioSugerido: 0.55 },
+                { nombre: "Hojas de Madero Negro (Madero)", precioSugerido: 0.12 },
+                { nombre: "Forraje verde o malezas deshidratadas", precioSugerido: 0.10 },
+                { nombre: "Hojas de Guandú molidas", precioSugerido: 0.25 },
+                { nombre: "Hojas de Gandul silvestre picadas", precioSugerido: 0.15 },
+                { nombre: "Ortiga de monte deshidratada", precioSugerido: 0.30 }
+            ],
+            calcio: [
+                { nombre: "Cáscara de huevo tostada y molida fina", precioSugerido: 0.15 },
+                { nombre: "Cáscara de huevo triturada", precioSugerido: 0.10 },
+                { nombre: "Cáscara de huevo triturada o Caliza", precioSugerido: 0.15 },
+                { nombre: "Cáscara de huevo o Conchilla molida", precioSugerido: 0.14 },
+                { nombre: "Ceniza de leña apagada y cernida", precioSugerido: 0.05 },
+                { nombre: "Polvo de roca fosfórica local", precioSugerido: 0.18 },
+                { nombre: "Polvo de hueso quemado artesanal", precioSugerido: 0.20 }
+            ]
         };
 
         // Esquema Sanitario Completo de Vacunación
@@ -536,6 +583,8 @@
         // --- SISTEMA DE DATOS EN MEMORIA Y LOCALSTORAGE ---
         let gallinas = [];
         let preciosInsumos = {};
+        let etapasAlimentacion = {};
+        let activeAccordionId = null; // ID de la gallina cuya ficha está abierta actualmente para no perder el foco
 
         // Insumos predeterminados y sus precios sugeridos de referencia en Chalatenango
         const preciosBaseDefecto = {
@@ -559,17 +608,32 @@
             "Frijol común tostado": 0.32,
             "Cáscara de huevo o Conchilla molida": 0.14,
             "Forraje verde o malezas deshidratadas": 0.10,
-            "Ceniza de leña apagada y cernida": 0.05
+            "Ceniza de leña apagada y cernida": 0.05,
+            // Precios iniciales para insumos del catálogo de reemplazos
+            "Arroz de descarte molido artesanal": 0.19,
+            "Yuca picada seca al sol": 0.16,
+            "Cebada molida local": 0.24,
+            "Harina de lombriz de tierra deshidratada": 0.70,
+            "Harina de pescado artesanal de río": 0.55,
+            "Salvado de maíz artesanal": 0.14,
+            "Pulpa de café seca molida": 0.10,
+            "Tusa de maíz seca molida fina": 0.08,
+            "Hojas de Guandú molidas": 0.25,
+            "Hojas de Gandul silvestre picadas": 0.15,
+            "Ortiga de monte deshidratada": 0.30,
+            "Polvo de roca fosfórica local": 0.18,
+            "Polvo de hueso quemado artesanal": 0.20
         };
 
         function cargarConfiguracion() {
             const dataGallinas = localStorage.getItem('av_gallinas_censo');
             const dataPrecios = localStorage.getItem('av_precios_insumos');
+            const dataRecetas = localStorage.getItem('av_recetas_etapas');
 
             if (dataGallinas) {
                 gallinas = JSON.parse(dataGallinas);
             } else {
-                gallinas = []; // Comienza completamente vacío por defecto
+                gallinas = []; 
             }
 
             if (dataPrecios) {
@@ -577,6 +641,13 @@
             } else {
                 preciosInsumos = { ...preciosBaseDefecto };
                 guardarPrecios();
+            }
+
+            if (dataRecetas) {
+                etapasAlimentacion = JSON.parse(dataRecetas);
+            } else {
+                etapasAlimentacion = JSON.parse(JSON.stringify(etapasAlimentacionDefecto)); // Copia profunda
+                guardarRecetas();
             }
         }
 
@@ -588,7 +659,11 @@
             localStorage.setItem('av_precios_insumos', JSON.stringify(preciosInsumos));
         }
 
-        // --- SISTEMA DE TOAST NOTIFICATIONS (Reemplazo moderno de alert) ---
+        function guardarRecetas() {
+            localStorage.setItem('av_recetas_etapas', JSON.stringify(etapasAlimentacion));
+        }
+
+        // --- SISTEMA DE TOAST NOTIFICATIONS (Mensajes del sistema) ---
         function mostrarToast(mensaje, tipo = 'success') {
             const container = document.getElementById('toast-container');
             const toast = document.createElement('div');
@@ -609,7 +684,7 @@
             }, 6000);
         }
 
-        // --- SISTEMA DE CONFIRMACIÓN MODAL (Reemplazo de confirm) ---
+        // --- SISTEMA DE CONFIRMACIÓN MODAL (Evitar alertas feas del sistema) ---
         let accionConfirmacion = null;
 
         function mostrarConfirmacion(titulo, mensaje, callback, esPeligroso = true) {
@@ -687,6 +762,36 @@
             }
         }
 
+        // --- MANEJO DE ACORDEONES SIN DESPLAZAMIENTO / JUMP ---
+        function toggleAccordion(id) {
+            const content = document.getElementById(id);
+            const arrow = document.getElementById(`arrow-${id}`);
+            
+            // Cerrar otros acordeones para mantener ordenado el censo
+            document.querySelectorAll('.accordion-content').forEach(el => {
+                if (el.id !== id) {
+                    el.classList.add('hidden');
+                }
+            });
+            document.querySelectorAll('[id^="arrow-"]').forEach(arr => {
+                if (arr.id !== `arrow-${id}`) {
+                    arr.classList.remove('rotate-180');
+                }
+            });
+
+            if (content) {
+                if (content.classList.contains('hidden')) {
+                    content.classList.remove('hidden');
+                    if (arrow) arrow.classList.add('rotate-180');
+                    activeAccordionId = id;
+                } else {
+                    content.classList.add('hidden');
+                    if (arrow) arrow.classList.remove('rotate-180');
+                    activeAccordionId = null;
+                }
+            }
+        }
+
         // --- MANEJO DE GALLINAS (ACORDEÓN Y CÁLCULOS) ---
 
         // Calcular edad de la gallina en semanas a partir de la fecha de nacimiento
@@ -731,6 +836,8 @@
 
                 // Construcción del bloque de acordeón
                 const accId = `gallina-acc-${gallina.id}`;
+                const isOpen = activeAccordionId === accId;
+                
                 const card = document.createElement('div');
                 card.className = "border-b border-stone-200 print-card";
                 card.innerHTML = `
@@ -747,12 +854,12 @@
                         </div>
                         <div class="flex items-center space-x-2">
                             <span class="text-[11px] text-stone-400">Ver Ficha</span>
-                            <svg id="arrow-${accId}" class="w-4 h-4 text-stone-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
+                            <svg id="arrow-${accId}" class="w-4 h-4 text-stone-400 transform transition-transform ${isOpen ? 'rotate-180' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
                         </div>
                     </div>
 
                     <!-- Ficha completa para Impresión y Perfil Detallado -->
-                    <div id="${accId}" class="hidden p-5 bg-stone-50/50 border-t border-stone-100 space-y-4 accordion-content">
+                    <div id="${accId}" class="${isOpen ? 'block' : 'hidden'} p-5 bg-stone-50/50 border-t border-stone-100 space-y-4 accordion-content">
                         <!-- Cabecera de Ficha en Impresión -->
                         <div class="hidden print:block border-b border-stone-300 pb-2 mb-3">
                             <div class="flex justify-between items-center">
@@ -820,7 +927,7 @@
                                                                 <span class="text-[9px] font-extrabold px-2.5 py-1 rounded-lg bg-emerald-600 text-white shadow-xs">
                                                                     Inyectada ✓
                                                                 </span>
-                                                                <button onclick="marcarVacunaAplicada('${gallina.id}', '${vac.nombre}', false)" class="text-[10px] text-stone-450 hover:text-rose-600 hover:underline font-semibold ml-1.5">
+                                                                <button onclick="marcarVacunaAplicada('${gallina.id}', '${vac.nombre}', false)" class="text-[10px] text-emerald-700 hover:text-emerald-950 hover:underline font-bold ml-1.5">
                                                                     Deshacer
                                                                 </button>
                                                             ` : `
@@ -842,13 +949,10 @@
                             </div>
                         </div>
 
-                        <!-- Panel de Acciones en la ficha -->
+                        <!-- Panel de Acciones en la ficha (Se ha removido el botón de Eliminar Registro Individual) -->
                         <div class="flex justify-end gap-2 pt-2 border-t border-stone-150/40 no-print">
                             <button onclick="copiarFichaGallinaWhatsApp('${gallina.id}')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-1.5 px-4 rounded-lg transition-all text-[11px] flex items-center shadow-xs">
                                 <span class="mr-1">📱</span> Copiar Ficha WhatsApp
-                            </button>
-                            <button onclick="solicitarEliminarGallina('${gallina.id}')" class="bg-red-50 hover:bg-red-100 border border-red-200 text-red-700 font-bold py-1.5 px-4 rounded-lg transition-all text-[11px]">
-                                Eliminar Registro
                             </button>
                         </div>
                     </div>
@@ -874,7 +978,6 @@
                     if (Array.isArray(vacunasAplicadas)) {
                         isApplied = vacunasAplicadas.some(name => name.toString().toLowerCase().trim() === v.nombre.toLowerCase().trim());
                     } else if (typeof vacunasAplicadas === 'object') {
-                        // Soporta matching estricto y case-insensitive robusto
                         isApplied = !!vacunasAplicadas[v.nombre] || 
                                     Object.keys(vacunasAplicadas).some(k => k.toLowerCase().trim() === v.nombre.toLowerCase().trim() && vacunasAplicadas[k]);
                     }
@@ -897,35 +1000,21 @@
                 }
                 if (checked) {
                     gallina.vacunasAplicadas[vacunaNombre] = true;
+                    mostrarToast(`Vacuna "${vacunaNombre}" inyectada con éxito a ${gallina.nombre}.`, "success");
                 } else {
                     delete gallina.vacunasAplicadas[vacunaNombre];
+                    mostrarToast(`Se revirtió la vacuna de "${vacunaNombre}" para ${gallina.nombre}.`, "warning");
                 }
                 guardarGallinas();
-                renderGallinas();
+                renderGallinas(); // El acordeón correspondiente permanecerá abierto gracias a activeAccordionId
                 renderDashboard();
             }
-        }
-
-        function solicitarEliminarGallina(id) {
-            mostrarConfirmacion(
-                "Eliminar Registro", 
-                "¿Estás seguro de que deseas eliminar permanentemente esta gallina?", 
-                () => {
-                    gallinas = gallinas.filter(g => g.id !== id);
-                    guardarGallinas();
-                    renderGallinas();
-                    renderDashboard();
-                    mostrarToast("Registro de gallina eliminado.", "warning");
-                }, 
-                true
-            );
         }
 
         // --- NORMALIZADOR DE IDENTIFICADORES Y NÚMEROS (OMITE LA 'C' INICIAL AUTOMÁTICAMENTE) ---
         function limpiarNumeroGallina(numStr) {
             if (!numStr) return "";
             let s = numStr.toString().trim();
-            // Remueve la letra 'C' o 'c' inicial si existe, dejando solo el número que le sigue
             if (/^[Cc]/i.test(s)) {
                 s = s.replace(/^[Cc]/i, '');
             }
@@ -937,7 +1026,6 @@
             if (!fechaStr) return null;
             let limpia = fechaStr.toString().trim().replace(/['"]/g, '');
             
-            // Buscar formato ISO: YYYY-MM-DD o YYYY/MM/DD
             let matchISO = limpia.match(/^(\d{4})[-\/.](\d{1,2})[-\/.](\d{1,2})$/);
             if (matchISO) {
                 let y = matchISO[1];
@@ -946,7 +1034,6 @@
                 return `${y}-${m}-${d}`;
             }
             
-            // Buscar formato Latino común: DD-MM-YYYY o DD/MM/YYYY
             let matchLatin = limpia.match(/^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})$/);
             if (matchLatin) {
                 let d = matchLatin[1].padStart(2, '0');
@@ -955,7 +1042,6 @@
                 return `${y}-${m}-${d}`;
             }
             
-            // Si no coincide con ninguno, intentar el parseador nativo de JS
             let parsed = Date.parse(limpia);
             if (!isNaN(parsed)) {
                 let d = new Date(parsed);
@@ -989,7 +1075,6 @@
                     continue;
                 }
 
-                // Ignorar llaves y corchetes que residen dentro de comillas (valores de texto)
                 if (c === '"' || c === "'") {
                     if (!enComillas) {
                         enComillas = c;
@@ -1011,7 +1096,7 @@
                             bloques.push(texto.substring(inicio, i + 1));
                             inicio = -1;
                         } else if (pila < 0) {
-                            pila = 0; // Prevenir desbalances de caracteres extraños
+                            pila = 0; 
                             inicio = -1;
                         }
                     }
@@ -1020,13 +1105,10 @@
             return bloques;
         }
 
-        // Limpiar y estructurar bloques de texto rotos para transformarlos en JSON válido
         function limpiarYParsearBloque(strObj) {
             try {
-                // Intento directo
                 return JSON.parse(strObj);
             } catch (e) {
-                // Parseo rústico usando regex de pares clave-valor tolerante
                 let obj = {};
                 let kvRegex = /(?:["']?([a-zA-Z0-9_ áéíóúñ°#\.\-]+)["']?)\s*[:=]\s*(?:"([^"]*)"|'([^']*)'|([^,}\n\s]+))/g;
                 let match;
@@ -1039,15 +1121,14 @@
             }
         }
 
-        // --- PROCESADOR ULTRA COLECTOR Y ROBUSTO DE DATOS ---
+        // --- PROCESADOR COLECTOR DE DATOS ---
         function extraerDatosRobustos(texto) {
             let saneado = texto.trim()
-                .replace(/[\u201C\u201D\u201E\u201F\u2033\u2036]/g, '"') // Saneamiento de comillas tipográficas
+                .replace(/[\u201C\u201D\u201E\u201F\u2033\u2036]/g, '"') 
                 .replace(/[\u2018\u2019\u201A\u201B\u2032\u2035]/g, "'");
 
             let rawData = [];
 
-            // Intento 1: Intento de lectura JSON completo si está perfectamente estructurado
             try {
                 let saneadoComas = saneado.replace(/,\s*([\]}])/g, '$1');
                 const parsed = JSON.parse(saneadoComas);
@@ -1056,7 +1137,6 @@
                 console.log("Lectura JSON completa falló. Extrayendo por balance de llaves...");
             }
 
-            // Intento 2: Extracción robusta de bloques {...} balanceados
             if (rawData.length === 0) {
                 let bloques = extraerBlocksDeObjetos(saneado);
                 bloques.forEach(bloque => {
@@ -1067,7 +1147,6 @@
                 });
             }
 
-            // Intento 3: Si no se halló nada estructural, procesar línea por línea como texto plano separado por signos comunes
             if (rawData.length === 0) {
                 const lineas = saneado.split('\n');
                 lineas.forEach(linea => {
@@ -1098,7 +1177,6 @@
                 });
             }
 
-            // Normalizar y mapear todos los objetos detectados mapeando únicamente las tres variables de interés
             let gallinasNormalizadas = [];
             rawData.forEach(item => {
                 if (item && typeof item === 'object') {
@@ -1112,7 +1190,6 @@
             return gallinasNormalizadas;
         }
 
-        // Recuperar arreglos de datos en cualquier nivel de la estructura JSON
         function buscarArreglosDeObjetos(data) {
             if (Array.isArray(data)) {
                 return data;
@@ -1128,7 +1205,6 @@
             return [];
         }
 
-        // Mapear de forma rústica y unificada los campos deseados de manera inteligente
         function normalizarObjetoGallina(rawObj) {
             if (!rawObj || typeof rawObj !== 'object') return null;
 
@@ -1140,22 +1216,19 @@
                 if (!rawObj.hasOwnProperty(key)) continue;
                 const cleanKey = key.toLowerCase()
                                     .normalize("NFD")
-                                    .replace(/[\u0300-\u036f]/g, "") // Remueve acentos
-                                    .replace(/[^a-z0-9]/g, "");    // Remueve signos, puntos y numerales
+                                    .replace(/[\u0300-\u036f]/g, "") 
+                                    .replace(/[^a-z0-9]/g, "");    
 
                 const val = rawObj[key];
                 if (val === undefined || val === null || typeof val === 'object') continue;
                 const valStr = val.toString().trim();
 
-                // Detección de Fecha de Nacimiento (Nacimiento)
                 if (cleanKey.includes("nac") || cleanKey.includes("dob") || cleanKey.includes("birth") || cleanKey === "fecha" || cleanKey.includes("date")) {
                     fechaNacimiento = normalizarFecha(valStr);
                 }
-                // Detección de Nombre
                 else if (cleanKey.includes("nom") || cleanKey.includes("nam") || cleanKey.includes("distintivo") || cleanKey.includes("apodo") || cleanKey.includes("ave")) {
                     nombre = valStr;
                 }
-                // Detección de ID / Número (Soporta alfanuméricos como c1, c2, c100 y omite la 'C'/'c')
                 else if (cleanKey === "id" || cleanKey === "num" || cleanKey === "numero" || cleanKey === "no" || cleanKey === "n" || cleanKey.includes("correlativo") || cleanKey.includes("codigo") || cleanKey.includes("gallina")) {
                     const cleanVal = valStr.replace(/["']/g, '').trim();
                     if (cleanVal !== "") {
@@ -1164,7 +1237,6 @@
                 }
             }
 
-            // Heurística de respaldo inteligente si faltan propiedades explícitas
             if (!fechaNacimiento) {
                 for (let key in rawObj) {
                     const val = rawObj[key];
@@ -1203,7 +1275,6 @@
                 }
             }
 
-            // Rellenos por defecto de seguridad si faltasen datos indispensables
             if (numero === null) {
                 numero = (Math.floor(Math.random() * 900) + 100).toString();
             }
@@ -1264,7 +1335,6 @@
                 const fechaNacimiento = item.fechaNacimiento;
 
                 if (numeroStr !== "" && fechaNacimiento) {
-                    // COMPROBACIÓN DE DUPLICADOS: Si la gallina ya existe (ID/Número ya registrado), NO se modifica ni se duplica. Se conserva intacta la existente.
                     const yaExisteNum = gallinas.some(g => g.numero.toString().toLowerCase().trim() === numeroStr.toLowerCase());
                     
                     if (!yaExisteNum) {
@@ -1297,7 +1367,7 @@
             mostrarToast(msg, 'success');
         }
 
-        // --- SISTEMA DE BORRADO SEGURO BAJO CONTRASEÑA ---
+        // --- SISTEMA DE BORRADO SEGURO ---
         function abrirModalBorrarTodo() {
             document.getElementById('borrado-contrasenia').value = '';
             document.getElementById('borrado-error-msg').classList.add('hidden');
@@ -1311,10 +1381,13 @@
             if (pass === "Tauro1996") {
                 gallinas = [];
                 preciosInsumos = { ...preciosBaseDefecto };
+                etapasAlimentacion = JSON.parse(JSON.stringify(etapasAlimentacionDefecto));
                 
                 guardarGallinas();
                 guardarPrecios();
+                guardarRecetas();
 
+                activeAccordionId = null;
                 renderDashboard();
                 renderGallinas();
                 
@@ -1325,20 +1398,66 @@
             }
         }
 
-        // --- SISTEMA DE ALIMENTACIÓN Y PRECIOS ---
+        // --- SISTEMA DE ALIMENTACIÓN Y REEMPLAZO DE INGREDIENTES ---
+
+        // Función para cambiar manualmente el ingrediente conservando la proporción nutricional de la etapa
+        function reemplazarIngrediente(etapaId, ingredienteIndex, nuevoIngredienteNombre) {
+            const etapa = etapasAlimentacion[etapaId];
+            if (!etapa) return;
+
+            const ingredienteOriginal = etapa.ingredientes[ingredienteIndex];
+            if (!ingredienteOriginal) return;
+
+            const ingredienteAnterior = ingredienteOriginal.nombre;
+            ingredienteOriginal.nombre = nuevoIngredienteNombre;
+
+            // Asegurar que el nuevo ingrediente tenga un precio en el tarifario local
+            if (preciosInsumos[nuevoIngredienteNombre] === undefined) {
+                // Buscar precio en nuestro catálogo de reemplazos para inicializarlo razonablemente
+                let precioCatalogo = 0.20;
+                const catKey = (ingredienteOriginal.categoria || ingredienteOriginal.category || "energia").toLowerCase();
+                if (catalogoReemplazos[catKey]) {
+                    const itemCat = catalogoReemplazos[catKey].find(i => i.nombre === nuevoIngredienteNombre);
+                    if (itemCat) {
+                        precioCatalogo = itemCat.precioSugerido;
+                    }
+                }
+                preciosInsumos[nuevoIngredienteNombre] = precioCatalogo;
+                guardarPrecios();
+            }
+
+            guardarRecetas();
+            mostrarToast(`Ingrediente cambiado:\n"${ingredienteAnterior}" ha sido sustituido por "${nuevoIngredienteNombre}". Se mantiene intacto el porcentaje de la mezcla (${ingredienteOriginal.porcentaje}%).`, "success");
+            
+            // Refrescar todos los cálculos y vistas asociadas
+            actualizarDetalleReceta();
+            calcularCensoConsumo();
+            renderPreciosEditor();
+            renderDashboard();
+        }
 
         function renderPreciosEditor() {
             const container = document.getElementById('precios-insumos-editor');
             container.innerHTML = '';
 
-            Object.keys(preciosInsumos).forEach(ingName => {
+            // Renderizar los precios de todos los ingredientes que están actualmente en uso en las etapas
+            const ingredientesEnUso = new Set();
+            Object.values(etapasAlimentacion).forEach(etapa => {
+                etapa.ingredientes.forEach(ing => {
+                    ingredientesEnUso.add(ing.nombre);
+                });
+            });
+
+            // Ordenar alfabéticamente para facilitar la lectura
+            Array.from(ingredientesEnUso).sort().forEach(ingName => {
+                const precio = preciosInsumos[ingName] !== undefined ? preciosInsumos[ingName] : 0.20;
                 const row = document.createElement('div');
                 row.className = "flex items-center justify-between text-xs border-b border-stone-100 pb-2";
                 row.innerHTML = `
-                    <span class="text-stone-700 font-semibold truncate max-w-[180px]">${ingName}</span>
+                    <span class="text-stone-700 font-semibold truncate max-w-[180px]" title="${ingName}">${ingName}</span>
                     <div class="flex items-center space-x-1">
                         <span class="text-stone-400">$</span>
-                        <input type="number" step="0.01" value="${preciosInsumos[ingName]}" onchange="actualizarPrecioInsumo('${ingName}', this.value)" class="w-16 bg-stone-50 border border-stone-200 text-center rounded p-1 text-xs focus:outline-none focus:ring-1 focus:ring-emerald-500">
+                        <input type="number" step="0.01" value="${precio}" onchange="actualizarPrecioInsumo('${ingName}', this.value)" class="w-16 bg-stone-50 border border-stone-200 text-center rounded p-1 text-xs focus:outline-none focus:ring-1 focus:ring-emerald-500 font-bold text-emerald-800">
                         <span class="text-stone-400">/lb</span>
                     </div>
                 `;
@@ -1367,25 +1486,53 @@
 
             let costoTotal100lbs = 0;
 
-            data.ingredientes.forEach(ing => {
+            data.ingredientes.forEach((ing, index) => {
                 const precioPorLb = preciosInsumos[ing.nombre] !== undefined ? preciosInsumos[ing.nombre] : 0;
                 const costoIng = ing.porcentaje * precioPorLb;
                 costoTotal100lbs += costoIng;
 
+                const catKey = (ing.categoria || ing.category || "energia").toLowerCase();
+                const alternativas = catalogoReemplazos[catKey] || [];
+
+                // Crear elemento del ingrediente
                 const item = document.createElement('div');
-                item.className = "bg-stone-50 p-3 rounded-xl border border-stone-150 flex flex-col sm:flex-row sm:items-center justify-between text-xs gap-1";
+                item.className = "bg-stone-50 p-4 rounded-xl border border-stone-150 flex flex-col space-y-3 text-xs";
+                
+                // Formular las opciones para el selector de reemplazo (Mínimo 5)
+                let selectOptionsHTML = `<option value="${ing.nombre}" selected>${ing.nombre} (Actual)</option>`;
+                alternativas.forEach(alt => {
+                    if (alt.nombre !== ing.nombre) {
+                        selectOptionsHTML += `<option value="${alt.nombre}">${alt.nombre}</option>`;
+                    }
+                });
+
                 item.innerHTML = `
-                    <div class="space-y-1">
-                        <span class="font-bold text-stone-800 block">${ing.nombre}</span>
-                        <div class="flex space-x-2 text-[10px] text-stone-400">
-                            <span>Proporción: ${ing.porcentaje}%</span>
-                            <span>•</span>
-                            <span>Costo por lb: $${precioPorLb.toFixed(2)}</span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div class="space-y-1">
+                            <div class="flex items-center space-x-1.5">
+                                <span class="bg-amber-100 text-amber-800 px-2 py-0.5 rounded font-bold text-[9px] uppercase tracking-wider">${catKey}</span>
+                                <span class="font-bold text-stone-800 text-sm">${ing.nombre}</span>
+                            </div>
+                            <div class="flex space-x-2 text-[10px] text-stone-400 font-semibold">
+                                <span>Proporción recomendada: ${ing.porcentaje}%</span>
+                                <span>•</span>
+                                <span>Costo actual por lb: $${precioPorLb.toFixed(2)}</span>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-stone-500 block">En 100 lbs: <strong class="text-stone-800">${ing.porcentaje} lbs</strong></span>
+                            <span class="text-[10px] text-emerald-800 font-bold block">Costo Parcial: $${costoIng.toFixed(2)}</span>
                         </div>
                     </div>
-                    <div class="text-right">
-                        <span class="text-stone-500 block">En 100 lbs: <strong class="text-stone-800">${ing.porcentaje} lbs</strong></span>
-                        <span class="text-[10px] text-emerald-800 font-semibold block">Costo Parcial: $${costoIng.toFixed(2)}</span>
+                    
+                    <!-- Selector elegante de reemplazo para mantener balanceada la fórmula -->
+                    <div class="pt-2 border-t border-stone-200/60 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <label class="text-[10px] font-bold text-stone-500 flex items-center">
+                            <span class="mr-1">♻️</span> Reemplazar por otra fuente de ${catKey}:
+                        </label>
+                        <select onchange="reemplazarIngrediente(${etapaId}, ${index}, this.value)" class="bg-white border border-stone-250 rounded-lg p-1.5 text-xs font-semibold text-emerald-800 focus:outline-none focus:ring-1 focus:ring-emerald-500 max-w-xs cursor-pointer">
+                            ${selectOptionsHTML}
+                        </select>
                     </div>
                 `;
                 listContainer.appendChild(item);
@@ -1417,6 +1564,7 @@
             let costoTotal30d = 0;
             let desgloseIngredientes = {};
 
+            // Inicializar desglose con todos los ingredientes posibles
             Object.keys(preciosInsumos).forEach(name => {
                 desgloseIngredientes[name] = 0;
             });
@@ -1470,10 +1618,10 @@
                                 return `
                                     <div class="bg-emerald-900/60 border border-emerald-800/80 p-3 rounded-xl flex justify-between items-center text-xs">
                                         <div class="space-y-0.5 max-w-[160px]">
-                                            <strong class="text-white block truncate font-bold">${name}</strong>
+                                            <strong class="text-white block truncate font-bold" title="${name}">${name}</strong>
                                             <span class="text-emerald-300 block text-[10px] font-semibold">$${precio.toFixed(2)} por lb</span>
                                         </div>
-                                        <div class="text-right">
+                                        <div class="text-right font-mono">
                                             <strong class="text-amber-300 text-sm block font-bold">${lbs.toFixed(2)} lbs</strong>
                                             <span class="text-[10px] text-white/80 block font-semibold">Subtotal: $${costoParcial.toFixed(2)}</span>
                                         </div>
@@ -1485,13 +1633,13 @@
 
                     <div class="bg-emerald-950 p-4 rounded-xl border border-emerald-800 flex justify-between items-center text-xs pt-3 mt-2">
                         <span class="text-emerald-200 font-bold uppercase tracking-wide">Costo Total de Alimentación:</span>
-                        <strong class="text-lg text-amber-400 font-black">$${costoTotal30d.toFixed(2)} USD</strong>
+                        <strong class="text-lg text-amber-400 font-black font-mono">$${costoTotal30d.toFixed(2)} USD</strong>
                     </div>
                 </div>
             `;
         }
 
-        // --- SISTEMAS DE EXPORTACIÓN Y COMPARTIR WHATSAPP ---
+        // --- SISTEMAS DE COMPARTIR WHATSAPP ---
 
         function copiarRecetaWhatsApp() {
             const etapaId = parseInt(document.getElementById('receta-etapa-selector').value);
@@ -1499,12 +1647,13 @@
             if (!data) return;
 
             let texto = `🐔 *FÓRMULA ARTESANAL: ${data.titulo.toUpperCase()}* (${data.semanas}) 🐔\n`;
-            texto += `_Nutrición Sostenible - Avicontrol Nueva Concepción_\n\n`;
-            texto += `*Ingredientes por cada 100 lbs (1 Quintal):*\n`;
+            texto += `_Nutrición Balanceada Sostenible - Nueva Concepción_\n\n`;
+            texto += `*Ingredientes por cada 100 lbs (1 Quintal) para Dieta Completa:*\n`;
             
             data.ingredientes.forEach(ing => {
                 const precio = preciosInsumos[ing.nombre] || 0;
-                texto += `• ${ing.nombre}: *${ing.porcentaje} lbs* (${ing.porcentaje}%) - Est: $${precio.toFixed(2)}/lb\n`;
+                const catKey = (ing.categoria || ing.category || "energia").toLowerCase();
+                texto += `• [${catKey.toUpperCase()}] ${ing.nombre}: *${ing.porcentaje} lbs* (${ing.porcentaje}%) - Est: $${precio.toFixed(2)}/lb\n`;
             });
 
             texto += `\n*Sugerencia de Mezclado:* ${data.consejo}\n`;
@@ -1523,7 +1672,6 @@
             });
         }
 
-        // COPIAR FICHAS INDIVIDUALES POR WHATSAPP (CON SECCIÓN EXPLÍCITA DE VACUNAS APLICADAS Y PENDIENTES)
         function copiarFichaGallinaWhatsApp(id) {
             const gallina = gallinas.find(g => g.id === id);
             if (!gallina) return;
@@ -1540,11 +1688,8 @@
 
             texto += `*💉 CONTROL DE VACUNACIÓN 💉*\n\n`;
 
-            // Filtrar las vacunas ya aplicadas de forma explícita
             const aplicadas = vacunasInfo.filter(v => v.aplicada);
-            // Filtrar las vacunas que ya corresponden pero no se han puesto (no aplicadas)
             const pendientes = vacunasInfo.filter(v => v.estado !== 'bloqueado' && !v.aplicada);
-            // Filtrar las vacunas futuras (bloqueadas)
             const proximas = vacunasInfo.filter(v => v.estado === 'bloqueado' && !v.aplicada);
 
             texto += `*✓ VACUNAS YA APLICADAS:*\n`;
@@ -1574,7 +1719,6 @@
 
             texto += `\n_Generado por Avicontrol Artesanal_ 🌾`;
 
-            // Copiar directamente al portapapeles
             navigator.clipboard.writeText(texto).then(() => {
                 mostrarToast(`Ficha de "${gallina.nombre}" copiada con éxito para WhatsApp.`, "success");
             }).catch(err => {
@@ -1624,29 +1768,6 @@
                 subtextAves.innerText = `Gallinas activas en el censo`;
             } else {
                 subtextAves.innerText = `Ingresa gallinas para comenzar`;
-            }
-
-            const statProximaVacuna = document.getElementById('stat-proxima-vacuna');
-            const statVacunaSubtext = document.getElementById('stat-vacuna-subtext');
-
-            if (gallinas.length === 0) {
-                statProximaVacuna.innerText = "Sin registros";
-                statVacunaSubtext.innerHTML = `Introduce datos de tus aves`;
-                statVacunaSubtext.className = "text-xs text-stone-400 font-medium mt-1";
-            } else {
-                const edadesValidas = gallinas.map(g => calcularEdadSemanas(g.fechaNacimiento));
-                const edadMinima = Math.min(...edadesValidas);
-                const vacunasCriticas = esquemaVacunas.filter(v => edadMinima >= v.semanaMin && edadMinima <= v.semanaMax);
-
-                if (vacunasCriticas.length > 0) {
-                    statProximaVacuna.innerText = vacunasCriticas[0].nombre;
-                    statVacunaSubtext.innerHTML = `<span class="inline-block w-2.5 h-2.5 bg-red-500 rounded-full mr-1.5 animate-pulse"></span> Alerta de Vacuna: Sem. ${edadMinima}`;
-                    statVacunaSubtext.className = "text-xs text-red-500 font-semibold mt-1 flex items-center";
-                } else {
-                    statProximaVacuna.innerText = "Ninguna crítica";
-                    statVacunaSubtext.innerHTML = `✔ Sanidad preventiva al día`;
-                    statVacunaSubtext.className = "text-xs text-emerald-600 font-semibold mt-1 flex items-center";
-                }
             }
 
             let totalLbs = 0;
@@ -1765,3 +1886,4 @@
     </script>
 </body>
 </html>
+
